@@ -31,6 +31,8 @@ plugins=(... kubectl)
 | kdelk    | `kubectl delete -k`                                     | Delete all resources defined in a kustomization directory                                        |
 | kge      | `kubectl get events --sort-by=".lastTimestamp"`         | Get events (sorted by timestamp)                                                                 |
 | kgew     | `kubectl get events --watch --sort-by=".lastTimestamp"` | Get events and watch as they occur (sorted by timestamp)                                         |
+| kg       | `kubectl get`                                           | Get one or more resources                                                                        |
+| kd       | `kubectl describe`                                      | Describe one or more resources in detail                                                         |
 |          |                                                         | **Pod management**                                                                               |
 | kgp      | `kubectl get pods`                                      | List all pods in ps output format                                                                |
 | kgpl     | `kgp -l`                                                | Get pods by label. Example: `kgpl "app=myapp" -n myns`                                           |
@@ -113,6 +115,7 @@ plugins=(... kubectl)
 |          |                                                         | **Node management**                                                                              |
 | kgno     | `kubectl get nodes`                                     | List the nodes in ps output format                                                               |
 | kgnosl   | `kubectl get nodes --show-labels`                       | List the nodes in ps output format with labels                                                   |
+| kgnow    | `kubectl get nodes --watch`                             | List the nodes, then watch for status changes (e.g. Ready/NotReady, cordoned, added or removed)  |
 | keno     | `kubectl edit node`                                     | Edit nodes resource from the default editor                                                      |
 | kdno     | `kubectl describe node`                                 | Describe node resource in detail                                                                 |
 | kdelno   | `kubectl delete node`                                   | Delete the node                                                                                  |

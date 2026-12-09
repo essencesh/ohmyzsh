@@ -47,6 +47,8 @@ alias kdelf='kubectl delete -f'
 alias kdelk='kubectl delete -k'
 alias kge='kubectl get events --sort-by=".lastTimestamp"'
 alias kgew='kubectl get events --sort-by=".lastTimestamp" --watch'
+alias kg='kubectl get'
+alias kd='kubectl describe'
 
 # Pod management.
 alias kgp='kubectl get pods'
@@ -157,6 +159,7 @@ alias kcp='kubectl cp'
 # Node Management
 alias kgno='kubectl get nodes'
 alias kgnosl='kubectl get nodes --show-labels'
+alias kgnow='kubectl get nodes --watch'
 alias keno='kubectl edit node'
 alias kdno='kubectl describe node'
 alias kdelno='kubectl delete node'

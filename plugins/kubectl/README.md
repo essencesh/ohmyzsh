@@ -78,6 +78,7 @@ plugins=(... kubectl)
 | kesec    | `kubectl edit secret`                                   | Edit secret resource                                                                             |
 | kdsec    | `kubectl describe secret`                               | Describe secret resource in detail                                                               |
 | kdelsec  | `kubectl delete secret`                                 | Delete the secret                                                                                |
+| kdecsec  | `kubectl get secret -o go-template=…`                   | Decode and display the values in a Secret. Example: `kdecsec my-secret`                           |
 |          |                                                         | **Deployment management**                                                                        |
 | kgd      | `kubectl get deployment`                                | Get the deployment                                                                               |
 | kgda     | `kubectl get deployment --all-namespaces`               | List deployments across all namespaces                                                           |
@@ -126,6 +127,10 @@ plugins=(... kubectl)
 | kepvc    | `kubectl edit pvc`                                      | Edit pvcs from the default editor                                                                |
 | kdpvc    | `kubectl describe pvc`                                  | Describe all pvcs                                                                                |
 | kdelpvc  | `kubectl delete pvc`                                    | Delete all pvcs matching passed arguments                                                        |
+|          |                                                         | **Endpoints management**                                                                         |
+| kgep     | `kubectl get endpoints`                                 | List all endpoints                                                                               |
+| kgepa    | `kubectl get endpoints --all-namespaces`                | List all endpoints across all namespaces                                                         |
+| kdep     | `kubectl describe endpoints`                            | Describe endpoints in detail                                                                     |
 |          |                                                         | **StatefulSets management**                                                                      |
 | kgss     | `kubectl get statefulset`                               | List the statefulsets in ps format                                                               |
 | kgssa    | `kubectl get statefulset --all-namespaces`              | List statefulsets across all namespaces                                                          |

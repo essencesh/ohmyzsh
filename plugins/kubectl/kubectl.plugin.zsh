@@ -100,6 +100,7 @@ alias kgseca='kubectl get secret --all-namespaces'
 alias kesec='kubectl edit secret'
 alias kdsec='kubectl describe secret'
 alias kdelsec='kubectl delete secret'
+alias kdecsec='kubectl get secret -o go-template='\''{{range $k,$v := .data}}{{"### "}}{{$k}}{{"\n"}}{{$v|base64decode}}{{"\n\n"}}{{end}}'\'''
 
 # Deployment management.
 alias kgd='kubectl get deployment'
@@ -171,6 +172,11 @@ alias kgpvcw='kgpvc --watch'
 alias kepvc='kubectl edit pvc'
 alias kdpvc='kubectl describe pvc'
 alias kdelpvc='kubectl delete pvc'
+
+# Endpoints management.
+alias kgep='kubectl get endpoints'
+alias kgepa='kubectl get endpoints --all-namespaces'
+alias kdep='kubectl describe endpoints'
 
 # Service account management.
 alias kdsa="kubectl describe sa"
